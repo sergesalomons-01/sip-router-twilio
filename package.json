@@ -1,0 +1,36 @@
+{
+  "name": "sip-bridge",
+  "version": "1.0.0",
+  "description": "Twilio SIP Domain to ElevenLabs Conversational AI bridge",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:watch": "vitest",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch & node --watch dist/index.js",
+    "setup-twilio": "npx tsx scripts/setup-twilio.ts",
+    "test-call": "npx tsx scripts/test-call.ts"
+  },
+  "dependencies": {
+    "@google-cloud/firestore": "^7.0",
+    "dotenv": "^17.2.4",
+    "express": "^4.18",
+    "twilio": "^5.0",
+    "zod": "^3.22"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17",
+    "@types/node": "^20",
+    "@types/supertest": "^6.0.3",
+    "@vitest/coverage-v8": "^4.0.18",
+    "supertest": "^7.2.2",
+    "tsx": "^4.7",
+    "typescript": "^5.3",
+    "vitest": "^4.0.18"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
